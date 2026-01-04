@@ -1,0 +1,32 @@
+[2026-01-04] Just Prompt MCP工具打包流程开始
+
+[2026-01-04] 第一阶段：代码构建阶段
+
+[2026-01-04] [✓] 步骤1：获取项目
+- GitHub URL: https://github.com/disler/just-prompt
+- 项目名: disler-just-prompt
+- Fork地址: https://github.com/iflow-mcp/disler-just-prompt
+- 本地路径: /Users/liuzhi/Desktop/notest-l1/data/disler-just-prompt
+
+[2026-01-04] [✓] 步骤2：阅读代码
+- 项目类型: Python项目
+- 主要功能: 提供统一的LLM提供商接口，支持OpenAI、Anthropic、Google Gemini、Groq、DeepSeek和Ollama
+- MCP工具列表:
+  1. prompt - 向多个LLM模型发送提示
+  2. prompt_from_file - 从文件向多个LLM模型发送提示
+  3. prompt_from_file_to_file - 从文件向多个LLM模型发送提示并保存响应
+  4. ceo_and_board - 向多个董事会成员模型发送提示并由CEO模型做出决策
+  5. list_providers - 列出所有可用的LLM提供商
+  6. list_models - 列出特定LLM提供商的所有可用模型
+- 传输协议: stdio
+- 入口点: just-prompt = "just_prompt.__main__:main"
+
+[2026-01-04] [✓] 步骤3：修改配置文件
+- 修改pyproject.toml: name从just-prompt改为iflow-mcp_disler-just-prompt
+
+[2026-01-04] [✓] 步骤4：构建项目
+- 构建成功: dist/iflow_mcp_disler_just_prompt-0.1.0-py3-none-any.whl
+
+[2026-01-04] [✓] 步骤5：本地测试
+- 测试成功: 发现6个工具
+- 工具列表: prompt, prompt_from_file, prompt_from_file_to_file, ceo_and_board, list_providers, list_models

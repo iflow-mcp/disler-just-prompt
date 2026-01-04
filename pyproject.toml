@@ -1,5 +1,5 @@
 [project]
-name = "just-prompt"
+name = "iflow-mcp_disler-just-prompt"
 version = "0.1.0"
 description = "A lightweight MCP server for various LLM providers"
 readme = "README.md"
